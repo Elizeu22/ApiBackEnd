@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "MyRecipe.API.Controllers.UsuarioController",
+    "Method": "Register",
+    "RelativePath": "Usuario",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MyRecipe.Comunication.Request.RequestUsuario",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "MyRecipe.Comunication.Responses.ResponseRegistroUsuario",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      }
+    ]
+  }
+]

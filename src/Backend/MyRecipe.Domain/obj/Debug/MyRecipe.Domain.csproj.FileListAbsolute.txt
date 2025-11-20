@@ -1,0 +1,10 @@
+C:\Api-Backend\src\Backend\MyRecipe.Domain\bin\Debug\MyRecipe.Domain.dll
+C:\Api-Backend\src\Backend\MyRecipe.Domain\bin\Debug\MyRecipe.Domain.pdb
+C:\Api-Backend\src\Backend\MyRecipe.Domain\bin\Debug\Microsoft.Analytics.Interfaces.dll
+C:\Api-Backend\src\Backend\MyRecipe.Domain\bin\Debug\Microsoft.Analytics.Interfaces.Streaming.dll
+C:\Api-Backend\src\Backend\MyRecipe.Domain\bin\Debug\Microsoft.Analytics.Types.dll
+C:\Api-Backend\src\Backend\MyRecipe.Domain\obj\Debug\MyRecipe.Domain.csproj.AssemblyReference.cache
+C:\Api-Backend\src\Backend\MyRecipe.Domain\obj\Debug\MyRecipe.Domain.csproj.CoreCompileInputs.cache
+C:\Api-Backend\src\Backend\MyRecipe.Domain\obj\Debug\MyRecipe.5F5ADB51.Up2Date
+C:\Api-Backend\src\Backend\MyRecipe.Domain\obj\Debug\MyRecipe.Domain.dll
+C:\Api-Backend\src\Backend\MyRecipe.Domain\obj\Debug\MyRecipe.Domain.pdb

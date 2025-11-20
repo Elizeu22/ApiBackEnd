@@ -1,0 +1,10 @@
+C:\Api-Backend\src\Shared\MyRecipe.Comunication\bin\Debug\MyRecipe.Comunication.dll
+C:\Api-Backend\src\Shared\MyRecipe.Comunication\bin\Debug\MyRecipe.Comunication.pdb
+C:\Api-Backend\src\Shared\MyRecipe.Comunication\bin\Debug\Microsoft.Analytics.Interfaces.dll
+C:\Api-Backend\src\Shared\MyRecipe.Comunication\bin\Debug\Microsoft.Analytics.Interfaces.Streaming.dll
+C:\Api-Backend\src\Shared\MyRecipe.Comunication\bin\Debug\Microsoft.Analytics.Types.dll
+C:\Api-Backend\src\Shared\MyRecipe.Comunication\obj\Debug\MyRecipe.Comunication.csproj.AssemblyReference.cache
+C:\Api-Backend\src\Shared\MyRecipe.Comunication\obj\Debug\MyRecipe.Comunication.csproj.CoreCompileInputs.cache
+C:\Api-Backend\src\Shared\MyRecipe.Comunication\obj\Debug\MyRecipe.4934B60A.Up2Date
+C:\Api-Backend\src\Shared\MyRecipe.Comunication\obj\Debug\MyRecipe.Comunication.dll
+C:\Api-Backend\src\Shared\MyRecipe.Comunication\obj\Debug\MyRecipe.Comunication.pdb

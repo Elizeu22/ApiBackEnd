@@ -1,0 +1,158 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Api-Backend\\src\\Backend\\MyRecipe.API\\MyRecipe.API.csproj": {}
+  },
+  "projects": {
+    "C:\\Api-Backend\\src\\Backend\\MyRecipe.API\\MyRecipe.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Api-Backend\\src\\Backend\\MyRecipe.API\\MyRecipe.API.csproj",
+        "projectName": "MyRecipe.API",
+        "projectPath": "C:\\Api-Backend\\src\\Backend\\MyRecipe.API\\MyRecipe.API.csproj",
+        "packagesPath": "C:\\Users\\Elizeu\\.nuget\\packages\\",
+        "outputPath": "C:\\Api-Backend\\src\\Backend\\MyRecipe.API\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Elizeu\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Api-Backend\\src\\Backend\\Myrecipe.Application\\MyRecipe.Application.csproj": {
+                "projectPath": "C:\\Api-Backend\\src\\Backend\\Myrecipe.Application\\MyRecipe.Application.csproj"
+              },
+              "C:\\Api-Backend\\src\\Shared\\MyRecipe.Comunication\\MyRecipe.Comunication.csproj": {
+                "projectPath": "C:\\Api-Backend\\src\\Shared\\MyRecipe.Comunication\\MyRecipe.Comunication.csproj"
+              },
+              "C:\\Api-Backend\\src\\Shared\\MyRecipe.Exceptions\\MyRecipe.Exceptions.csproj": {
+                "projectPath": "C:\\Api-Backend\\src\\Shared\\MyRecipe.Exceptions\\MyRecipe.Exceptions.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Api-Backend\\src\\Backend\\Myrecipe.Application\\MyRecipe.Application.csproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Api-Backend\\src\\Backend\\Myrecipe.Application\\MyRecipe.Application.csproj",
+        "projectName": "MyRecipe.Application",
+        "projectPath": "C:\\Api-Backend\\src\\Backend\\Myrecipe.Application\\MyRecipe.Application.csproj",
+        "frameworks": {
+          "net48": {
+            "projectReferences": {
+              "C:\\Api-Backend\\src\\Backend\\MyRecipe.Domain\\MyRecipe.Domain.csproj": {
+                "projectPath": "C:\\Api-Backend\\src\\Backend\\MyRecipe.Domain\\MyRecipe.Domain.csproj"
+              },
+              "C:\\Api-Backend\\src\\Shared\\MyRecipe.Comunication\\MyRecipe.Comunication.csproj": {
+                "projectPath": "C:\\Api-Backend\\src\\Shared\\MyRecipe.Comunication\\MyRecipe.Comunication.csproj"
+              },
+              "C:\\Api-Backend\\src\\Shared\\MyRecipe.Exceptions\\MyRecipe.Exceptions.csproj": {
+                "projectPath": "C:\\Api-Backend\\src\\Shared\\MyRecipe.Exceptions\\MyRecipe.Exceptions.csproj"
+              }
+            }
+          }
+        }
+      },
+      "frameworks": {
+        "net48": {}
+      }
+    },
+    "C:\\Api-Backend\\src\\Backend\\MyRecipe.Domain\\MyRecipe.Domain.csproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Api-Backend\\src\\Backend\\MyRecipe.Domain\\MyRecipe.Domain.csproj",
+        "projectName": "MyRecipe.Domain",
+        "projectPath": "C:\\Api-Backend\\src\\Backend\\MyRecipe.Domain\\MyRecipe.Domain.csproj",
+        "frameworks": {
+          "net48": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net48": {}
+      }
+    },
+    "C:\\Api-Backend\\src\\Shared\\MyRecipe.Comunication\\MyRecipe.Comunication.csproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Api-Backend\\src\\Shared\\MyRecipe.Comunication\\MyRecipe.Comunication.csproj",
+        "projectName": "MyRecipe.Comunication",
+        "projectPath": "C:\\Api-Backend\\src\\Shared\\MyRecipe.Comunication\\MyRecipe.Comunication.csproj",
+        "frameworks": {
+          "net48": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net48": {}
+      }
+    },
+    "C:\\Api-Backend\\src\\Shared\\MyRecipe.Exceptions\\MyRecipe.Exceptions.csproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Api-Backend\\src\\Shared\\MyRecipe.Exceptions\\MyRecipe.Exceptions.csproj",
+        "projectName": "MyRecipe.Exceptions",
+        "projectPath": "C:\\Api-Backend\\src\\Shared\\MyRecipe.Exceptions\\MyRecipe.Exceptions.csproj",
+        "frameworks": {
+          "net48": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net48": {}
+      }
+    }
+  }
+}
